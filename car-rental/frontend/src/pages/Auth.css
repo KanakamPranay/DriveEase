@@ -1,0 +1,23 @@
+.auth-page {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+}
+.auth-logo {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: var(--text);
+}
+.auth-logo span { color: var(--primary); }
+.auth-title { font-size: 26px; margin-bottom: 6px; }
+.auth-sub { margin-bottom: 28px; font-size: 14px; }
+.auth-footer { margin-top: 24px; text-align: center; font-size: 14px; }

@@ -1,0 +1,52 @@
+.cars-hero {
+  background: var(--dark-2);
+  border-bottom: 1px solid var(--border);
+  padding: 60px 0 40px;
+}
+.cars-hero h1 { font-size: 42px; margin-bottom: 8px; }
+
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.filter-search { flex: 1; min-width: 200px; }
+
+.filter-categories { display: flex; gap: 8px; flex-wrap: wrap; }
+.cat-btn {
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: var(--dark-3);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.cat-btn:hover, .cat-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.filter-right { display: flex; align-items: center; gap: 16px; margin-left: auto; }
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.toggle-label input { accent-color: var(--primary); }
+
+.results-info { font-size: 14px; }
+.results-info strong { color: var(--text); }
+
+.empty-state { padding: 60px; }

@@ -1,0 +1,8 @@
+.account-page { min-height: 80vh; }
+.account-header { display: flex; align-items: center; gap: 20px; margin-bottom: 32px; }
+.account-avatar { width: 72px; height: 72px; border-radius: 50%; background: var(--primary); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 28px; font-weight: 800; color: #fff; flex-shrink: 0; }
+.account-header h1 { font-size: 26px; margin-bottom: 4px; }
+.account-tabs { display: flex; gap: 4px; margin-bottom: 24px; background: var(--dark-2); padding: 4px; border-radius: 10px; width: fit-content; }
+.tab-btn { padding: 9px 20px; border-radius: 8px; background: transparent; border: none; color: var(--text-muted); font-size: 14px; font-weight: 500; cursor: pointer; transition: var(--transition); }
+.tab-btn.active { background: var(--card); color: var(--text); }
+.account-content { max-width: 600px; }

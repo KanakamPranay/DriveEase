@@ -1,0 +1,9 @@
+.contact-hero { background: var(--dark-2); border-bottom: 1px solid var(--border); padding: 60px 0 40px; }
+.contact-hero h1 { font-size: 42px; margin-bottom: 8px; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+.contact-info h2 { font-size: 26px; margin-bottom: 8px; }
+.contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
+.contact-icon { font-size: 24px; margin-top: 2px; }
+.contact-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); margin-bottom: 3px; }
+.contact-val { font-size: 15px; font-weight: 500; }
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
